@@ -1,0 +1,6 @@
+{
+  "name": "Stock Market Data Analyzer",
+  "description": "A comprehensive tool for analyzing historical stock data, computing technical indicators, and backtesting trading strategies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["Data Analysis", "Financial Tracking", "Visualization"]
+}
